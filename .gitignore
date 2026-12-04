@@ -1,0 +1,10 @@
+.venv/
+**/.venv/
+__pycache__/
+*.pyc
+parkvision/archive*/
+parkvision/data/
+*.pth
+*.pt
+*.pkl
+*.joblib
