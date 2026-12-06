@@ -3,6 +3,9 @@
 À partir d'une caméra fixe, indiquer si chaque place est **libre** ou **occupée**,
 et comparer méthodes classiques, apprentissage automatique et apprentissage profond.
 
+Pour une explication détaillée de l’architecture, des modèles, du format des
+données et du parcours d’une analyse, consulter le [guide du code](docs/ARCHITECTURE.md).
+
 ## 1. Les fichiers
 
 | Fichier | Rôle | Concepts du cours |
